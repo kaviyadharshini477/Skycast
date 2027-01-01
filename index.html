@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast | Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="dashboard">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">🌤️</span>
+                <span>SkyCast</span>
+            </div>
+
+            <div class="header-tag">WEATHER DASHBOARD</div>
+        </header>
+
+        <!-- Search -->
+        <section class="search-section">
+            <div>
+                <p class="eyebrow">YOUR WEATHER COMPANION</p>
+                <h1>Discover the weather<br>
+                    <span>around you.</span>
+                </h1>
+                <p class="description">
+                    Stay updated with your daily weather forecast.
+                </p>
+            </div>
+
+            <form class="search-form" id="searchForm">
+                <span>⌕</span>
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Search your city..."
+                    aria-label="Enter city name"
+                    required
+                >
+                <button type="submit">Search</button>
+            </form>
+        </section>
+
+        <!-- Current Weather -->
+        <section class="current-card">
+
+            <div class="current-top">
+                <div>
+                    <p class="eyebrow">CURRENT WEATHER</p>
+                    <h2 id="cityName">Chennai, India</h2>
+                    <p class="date" id="currentDate">Today's weather</p>
+                </div>
+
+                <span class="live-badge">
+                    <span class="live-dot"></span>
+                    DEMO DATA
+                </span>
+            </div>
+
+            <div class="current-main">
+
+                <div class="temperature-area">
+                    <div class="weather-icon" id="weatherIcon">☀️</div>
+                    <div>
+                        <h3 id="temperature">32°</h3>
+                        <p id="condition">Sunny</p>
+                    </div>
+                </div>
+
+                <div class="temperature-range">
+                    <p>Feels like</p>
+                    <h3>34°C</h3>
+                    <p>H: 35° &nbsp; L: 25°</p>
+                </div>
+
+            </div>
+
+            <div class="current-bottom">
+                <div>
+                    <span>💨</span>
+                    <p>Wind speed</p>
+                    <h3>12 km/h</h3>
+                </div>
+
+                <div>
+                    <span>💧</span>
+                    <p>Humidity</p>
+                    <h3>65%</h3>
+                </div>
+
+                <div>
+                    <span>☀️</span>
+                    <p>UV Index</p>
+                    <h3>Moderate</h3>
+                </div>
+
+                <div>
+                    <span>👁️</span>
+                    <p>Visibility</p>
+                    <h3>10 km</h3>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Weekly Forecast -->
+        <section class="forecast-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">PLAN YOUR WEEK</p>
+                    <h2>7-Day Forecast</h2>
+                </div>
+                <span class="section-note">Next 7 days</span>
+            </div>
+
+            <div class="forecast-container">
+
+                <article class="forecast-card active">
+                    <p>MON</p>
+                    <span>☀️</span>
+                    <h3>32°</h3>
+                    <p>25°</p>
+                    <small>Sunny</small>
+                </article>
+
+                <article class="forecast-card">
+                    <p>TUE</p>
+                    <span>⛅</span>
+                    <h3>30°</h3>
+                    <p>24°</p>
+                    <small>Cloudy</small>
+                </article>
+
+                <article class="forecast-card">
+                    <p>WED</p>
+                    <span>🌧️</span>
+                    <h3>28°</h3>
+                    <p>23°</p>
+                    <small>Rainy</small>
+                </article>
+
+                <article class="forecast-card">
+                    <p>THU</p>
+                    <span>🌤️</span>
+                    <h3>31°</h3>
+                    <p>24°</p>
+                    <small>Clear</small>
+                </article>
+
+                <article class="forecast-card">
+                    <p>FRI</p>
+                    <span>☀️</span>
+                    <h3>33°</h3>
+                    <p>26°</p>
+                    <small>Sunny</small>
+                </article>
+
+                <article class="forecast-card">
+                    <p>SAT</p>
+                    <span>🌦️</span>
+                    <h3>29°</h3>
+                    <p>24°</p>
+                    <small>Showers</small>
+                </article>
+
+                <article class="forecast-card">
+                    <p>SUN</p>
+                    <span>☁️</span>
+                    <h3>30°</h3>
+                    <p>25°</p>
+                    <small>Cloudy</small>
+                </article>
+
+            </div>
+        </section>
+
+        <footer>
+            <p>SkyCast © 2027 | Made with ☁️ and ❤️</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
